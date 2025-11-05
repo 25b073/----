@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NetBSD 소개</title>
+  <style>
+    body{font-family:'Segoe UI',sans-serif;background:#041b3b;color:#e8f0ff;padding:2rem}
+    .card{max-width:900px;margin:2rem auto;background:rgba(255,255,255,0.03);padding:1.4rem;border-radius:12px}
+    /* 헤더: 제목 옆에 이미지 배치 */
+    .header{display:flex;align-items:center;gap:.6rem;flex-wrap:nowrap;margin-bottom:0.6rem}
+    .title-block h1{margin:0;font-size:1.8rem}
+    .cover-img{flex:0 0 auto;margin-left:.4rem}
+    .cover-img img{width:48px;height:48px;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,0.5);display:block}
+    .btn{display:inline-block;padding:.8rem 1.2rem;border-radius:8px;text-decoration:none;background:#4b6cb7;color:#fff;font-weight:700}
+    @media(max-width:520px){ .cover-img img{width:40px;height:40px} .title-block h1{font-size:1.4rem} }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="title-block">
+        <h1>NetBSD</h1>
+      </div>
+      <div class="cover-img" aria-hidden="true">
+        <img src="../img/netbsd.svg" alt="NetBSD 로고">
+      </div>
+    </div>
+    <p>NetBSD는 이식성과 경량성이 뛰어난 BSD 계열 운영체제입니다. 다양한 플랫폼에서 동작하며 개발자와 임베디드 시스템에서 자주 사용됩니다.</p>
+
+    <div style="margin-top:1rem">
+      <a class="btn" href="https://www.netbsd.org/" target="_blank" rel="noopener">NetBSD 설치하기</a>
+      <a class="btn" href="../index.html" style="background:#666;margin-left:.6rem">뒤로</a>
+    </div>
+  </div>
+</body>
+</html>

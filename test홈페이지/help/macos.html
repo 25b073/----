@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>macOS 소개</title>
+  <style>
+    body{font-family:'Segoe UI',sans-serif;background:#0f1720;color:#e8f6ff;padding:2rem}
+    .card{max-width:900px;margin:2rem auto;background:rgba(255,255,255,0.03);padding:1.4rem;border-radius:12px}
+    /* 헤더: 제목 바로 오른쪽에 이미지가 붙도록 설정 */
+    .header{display:flex;align-items:center;gap:.4rem;flex-wrap:nowrap;margin-bottom:0.6rem}
+    .title-block h1{margin:0;font-size:1.8rem}
+    .cover-img{flex:0 0 auto}
+    .cover-img img{width:48px;height:48px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.5);display:block;margin:0}
+    .btn{display:inline-block;padding:.8rem 1.2rem;border-radius:8px;text-decoration:none;background:#111;color:#fff;font-weight:700}
+    @media(max-width:520px){
+      .header{gap:.3rem}
+      .cover-img img{width:40px;height:40px}
+      .title-block h1{font-size:1.4rem}
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="title-block">
+        <h1>macOS</h1>
+      </div>
+      <div class="cover-img" aria-hidden="true">
+        <img src="../img/images.png" alt="macOS 이미지">
+      </div>
+    </div>
+
+    <p>Apple의 데스크톱 운영체제입니다. macOS는 애플 하드웨어와 깊게 통합되어 있으며 안정성과 생산성에 강점이 있습니다. 공식적으로는 Apple 기기에서 사용하도록 권장됩니다.</p>
+    <p>설치/복구 도구와 설치 이미지는 애플 공식 사이트 또는 App Store를 통해 제공됩니다. 비공식적으로는 해킨토시 방법이 있으나 라이선스·호환성 제약이 있습니다.</p>
+
+    <div style="margin-top:1rem">
+      <a class="btn" href="https://www.apple.com/macos/" target="_blank" rel="noopener">macOS 설치하기</a>
+      <a class="btn" href="../index.html" style="background:#666;margin-left:.6rem">뒤로</a>
+    </div>
+  </div>
+</body>
+</html>

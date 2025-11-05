@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>자기소개 홈페이지</title>
+    <style>
+        body { font-family: '맑은 고딕', Arial, sans-serif; background: #f4f4f9; margin: 0; }
+        header { background: #4a90e2; color: white; padding: 2rem 1rem; text-align: center; }
+        section { background: white; margin: 2rem auto; padding: 2rem; max-width: 600px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);}
+        h2 { color: #4a90e2; }
+        footer { text-align: center; padding: 1rem; background: #eee; color: #555; }
+        label { display: block; margin-top: 1rem; }
+        input, textarea { width: 100%; padding: 0.5rem; margin-top: 0.5rem; border-radius: 5px; border: 1px solid #ccc; }
+        button { margin-top: 1rem; padding: 0.7rem 2rem; background: #4a90e2; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #357abd; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>안녕하세요!</h1>
+        <p id="userName">저는 홍길동입니다. 만나서 반갑습니다!</p>
+    </header>
+    <section id="formSection">
+        <h2>자기소개 입력</h2>
+        <form id="profileForm">
+            <label>이름: <input type="text" id="name" required></label>
+            <label>자기소개: <textarea id="intro" rows="3" required></textarea></label>
+            <label>기술(쉼표로 구분): <input type="text" id="skills" required></label>
+            <label>이메일: <input type="email" id="email" required></label>
+            <label>전화번호: <input type="text" id="phone" required></label>
+            <button type="submit">저장</button>
+        </form>
+    </section>
+    <section id="introduction" style="display:none;">
+        <h2>소개</h2>
+        <p id="introText"></p>
+    </section>
+    <section id="skillsSection" style="display:none;">
+        <h2>기술</h2>
+        <ul id="skillsList"></ul>
+    </section>
+    <section id="contactSection" style="display:none;">
+        <h2>연락처</h2>
+        <p id="emailText"></p>
+        <p id="phoneText"></p>
+    </section>
+    <footer>
+        <p id="footerText">&copy; 2025 홍길동. 모든 권리 보유.</p>
+    </footer>
+    <script>
+        document.getElementById('profileForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // 값 가져오기
+            const name = document.getElementById('name').value;
+            const intro = document.getElementById('intro').value;
+            const skills = document.getElementById('skills').value.split(',');
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+
+            // 값 표시
+            document.getElementById('userName').textContent = `저는 ${name}입니다. 만나서 반갑습니다!`;
+            document.getElementById('introText').textContent = intro;
+            document.getElementById('emailText').textContent = `이메일: ${email}`;
+            document.getElementById('phoneText').textContent = `전화번호: ${phone}`;
+            document.getElementById('footerText').textContent = `© 2025 ${name}. 모든 권리 보유.`;
+
+            // 기술 목록 표시
+            const skillsList = document.getElementById('skillsList');
+            skillsList.innerHTML = '';
+            skills.forEach(skill => {
+                const li = document.createElement('li');
+                li.textContent = skill.trim();
+                skillsList.appendChild(li);
+            });
+
+            // 섹션 보이기
+            document.getElementById('introduction').style.display = '';
+            document.getElementById('skillsSection').style.display = '';
+            document.getElementById('contactSection').style.display = '';
+
+            // 입력 폼 숨기기
+            document.getElementById('formSection').style.display = 'none';
+        });
+    </script>
+</body>
+</html>
